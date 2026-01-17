@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|d:\\usuarios\\ivanmy\\documents\\unity\\steamborg\\assets\\scripts\\tipodeataque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tipodeataque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\ataque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ataque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|d:\\usuarios\\ivanmy\\documents\\unity\\steamborg\\assets\\scripts\\pcombatcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pcombatcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\evida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\evida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\phealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\phealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\pcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\assets\\scripts\\pmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TipoDeAtaque.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\TipoDeAtaque.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TipoDeAtaque.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\TipoDeAtaque.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TipoDeAtaque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:41:19.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PCombatCombo.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombatCombo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PCombatCombo.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombatCombo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PCombatCombo.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwHIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:23:20.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ataque.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\Ataque.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Ataque.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\Ataque.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Ataque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:27:20.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Evida.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\Evida.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Evida.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\Evida.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Evida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:41:02.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerState.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PlayerState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerState.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PlayerState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:57:03.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerManager.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerManager.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PlayerManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:39:25.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PCombat.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombat.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PCombat.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombat.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PCombat.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwFwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:03:42.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PHealth.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PHealth.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PHealth.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:03:07.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PMovement.cs",
+              "DocumentMoniker": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PMovement.cs",
+              "ToolTip": "D:\\Usuarios\\IvanMY\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PMovement.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwGAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:04:16.972Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

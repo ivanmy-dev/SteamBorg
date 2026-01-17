@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ivana\\Documents\\Unity\\SteamBorg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|d:\\ivana\\documents\\unity\\steamborg\\assets\\scripts\\pcombatcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pcombatcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|d:\\ivana\\documents\\unity\\steamborg\\assets\\scripts\\portalvisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalvisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|D:\\ivana\\Documents\\Unity\\SteamBorg\\assets\\scripts\\portalmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|d:\\ivana\\documents\\unity\\steamborg\\assets\\scripts\\datosboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16DDC63E-DD38-7D9D-7645-EB6E8A66CF07}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\datosboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PCombatCombo.cs",
+              "DocumentMoniker": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombatCombo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PCombatCombo.cs",
+              "ToolTip": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PCombatCombo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PCombatCombo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T20:53:30.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatosBoss.cs",
+              "DocumentMoniker": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\DatosBoss.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DatosBoss.cs",
+              "ToolTip": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\DatosBoss.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DatosBoss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T20:19:49.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PortalVisual.cs",
+              "DocumentMoniker": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PortalVisual.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalVisual.cs",
+              "ToolTip": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PortalVisual.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalVisual.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T20:11:49.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortalManager.cs",
+              "DocumentMoniker": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PortalManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalManager.cs",
+              "ToolTip": "D:\\ivana\\Documents\\Unity\\SteamBorg\\Assets\\Scripts\\PortalManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T20:11:49.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
